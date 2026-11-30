@@ -32,7 +32,7 @@ Open `frontend.html` in a browser or use <http://127.0.0.1:8000/docs>.
 
 ## Data
 
-`school_database.db` is a sample SQLite database stored beside the application. The API creates the required table if it does not already exist.
+`school_database.db` is created beside the application on first run (it is git-ignored). The API creates the required table if it does not already exist.
 
 `Train.py` is an experimental PyCaret training script retained as part of the learning history; the complete grade-prediction application is documented in [`student_perfromance_predictions`](../student_perfromance_predictions/).
 
